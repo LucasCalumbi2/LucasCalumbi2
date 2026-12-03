@@ -1,22 +1,19 @@
 ----------------------------------
 ![gif-fnaf](./assets/gif-fnaf.gif)
 ----------------------------------
-
 # ヾ(•ω•`) Lucas Calumbi (｡･∀･)ﾉﾞ
-
-## Sobre mim:
-
-* Sou estudante do curso de Ciência da Computação na CESAR School
-* Habilidades em programação e resolução de problemas
-* Possuo nível intermediário em inglês
+##<br>Sobre mim:
+* Sou estudante do curso de Ciência da Computação na CESAR School<br>
+* Habilidades em programação e resolução de problemas<br>
+* Possuo nível intermediário em inglês<br>
 * Hobbies: jogar Video-Games, ouvir música e andar de bicicleta
 
+----------------------------------
 ## Linguagens e Ferramentas:
-
-* Domínio em Python
-* Conhecimentos em C++ e HTML
-* Arduino
-* Visual Studio Code
+* Domínio em Python<br>
+* Conhecimentos em C++ e HTML<br>
+* Arduino<br>
+* Visual Studio Code<br>
 * Pycharm
 
 ----------------------------------
