@@ -8,7 +8,6 @@
 * Possuo nível intermediário em inglês<br>
 * Hobbies: jogar Video-Games, ouvir música e andar de bicicleta
 
-----------------------------------
 ## Linguagens e Ferramentas:
 * Domínio em Python<br>
 * Conhecimentos em C++ e HTML<br>
