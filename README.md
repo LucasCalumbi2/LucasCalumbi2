@@ -5,4 +5,4 @@
 ----------------------------------
 ## Sobre mim:
 Sou estudante do curso de Ciência da Computação na CESAR School
-Dominio em Python e conhecimentos em C++ e HTML
+/ Dominio em Python e conhecimentos em C++ e HTML
