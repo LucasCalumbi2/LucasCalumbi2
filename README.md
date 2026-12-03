@@ -1,7 +1,5 @@
 ![gif-fnaf](./assets/gif-fnaf.gif)
 
-----------------------------------
-
 # ヾ(•ω•`) Lucas Calumbi (｡･∀･)ﾉﾞ
 
 ## Sobre mim:
