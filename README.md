@@ -28,8 +28,8 @@
 
 ----------------------------------
 ### 🗯️Estatísticas Gerais:
-![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi&show_icons=true&theme=tokyonight)
+![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
 
 ----------------------------------
 ### 🗯️Linguagens Utilizadas:
-![Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=LucasCalumbi&layout=compact&theme=tokyonight)
+![Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=LucasCalumbi2&layout=compact&theme=tokyonight)
