@@ -1,6 +1,6 @@
----
+----------------------------------
 ![gif-fnaf](./assets/gif-fnaf.gif)
----
+----------------------------------
 # ヾ(•ω•`) Lucas Calumbi (｡･∀･)ﾉﾞ
 ## Sobre mim:
 * Sou estudante do curso de Ciência da Computação na CESAR School<br>
