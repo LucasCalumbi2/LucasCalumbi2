@@ -1,4 +1,4 @@
-![gif-fnaf)(./assets/gif-fnaf.gif)
+![gif-fnaf](./assets/gif-fnaf.gif)
 ## Hi there 👋
 
 <!--
