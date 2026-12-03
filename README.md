@@ -2,11 +2,12 @@
 ![gif-fnaf](./assets/gif-fnaf.gif)
 ----------------------------------
 # ヾ(•ω•`) Lucas Calumbi (｡･∀･)ﾉﾞ
+
 ## Sobre mim:
-<br>* Sou estudante do curso de Ciência da Computação na CESAR School<br>
-<br>* Habilidades em programação e resolução de problemas<br>
-<br>* Possuo nível intermediário em inglês<br>
-<br>* Hobbies: jogar Video-Games, ouvir música e andar de bicicleta
+* Sou estudante do curso de Ciência da Computação na CESAR School<br>
+* Habilidades em programação e resolução de problemas<br>
+* Possuo nível intermediário em inglês<br>
+* Hobbies: jogar Video-Games, ouvir música e andar de bicicleta
 
 ----------------------------------
 ## Linguagens e Ferramentas:
