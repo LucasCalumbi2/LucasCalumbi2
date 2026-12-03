@@ -12,9 +12,9 @@
 ### 🛠Linguagens e Ferramentas:
 * Domínio em Python<br>
 * Conhecimentos em C++ e HTML<br>
-* Arduino<br>
-* Visual Studio Code<br>
-* Pycharm
+* Conhecimento em Arduino<br>
+* Utilizo Visual Studio Code<br>
+* Já utilizei Pycharm
 
 ----------------------------------
 ### 💻Projetos em grupo:
