@@ -18,6 +18,6 @@
 
 ----------------------------------
 ## Projetos em grupo:
--SentinelaLog - sistema escolar com foco em segurança<br>
--Sacred Dungeons - jogo rgp narrativo no code<br>
--SenseMap - Mapa tátil com audio descrição
+-[SentinelaLog](https://github.com/Steven794/Projeto_Python) - sistema escolar com foco em segurança<br>
+-[Sacred Dungeons](https://github.com/LucasCalumbi2/Sacred-Dungeons-game) - jogo rgp narrativo no code<br>
+-[SenseMap](https://github.com/H3artxt/SensiMap) - Mapa tátil com audio descrição
