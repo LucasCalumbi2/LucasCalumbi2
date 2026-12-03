@@ -9,3 +9,11 @@
 -Possuo nível intermediário em inglês
 
 ----------------------------------
+## Linguagens e Ferramentas:
+-Domínio em Python<br>
+-Conhecimentos em C++ e HTML<br>
+-Arduino<br>
+-Visual Studio Code<br>
+-Pycharm
+
+----------------------------------
