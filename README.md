@@ -3,6 +3,7 @@
 ----------------------------------
 # ヾ(•ω•`) Lucas Calumbi (｡･∀･)ﾉﾞ
 
+----------------------------------
 ## Sobre mim:
 * Sou estudante do curso de Ciência da Computação na CESAR School<br>
 * Habilidades em programação e resolução de problemas<br>
@@ -27,9 +28,8 @@
 ## Contato:
 * [Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
 
+----------------------------------
 ## Estatísticas Gerais:
 ![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
-
-----------------------------------
 ## Linguagens Utilizadas:
 ![Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=LucasCalumbi2&layout=compact&theme=tokyonight)
