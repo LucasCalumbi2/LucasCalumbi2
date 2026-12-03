@@ -17,3 +17,7 @@
 -Pycharm
 
 ----------------------------------
+## Projetos em grupo:
+-SentinelaLog - sistema escolar com foco em segurança<br>
+-Sacred Dungeons - jogo rgp narrativo no code<br>
+-SenseMap - Mapa tátil com audio descrição
