@@ -10,7 +10,7 @@
 
 ----------------------------------
 ### 🛠Linguagens e Ferramentas:
-* Domínio em Python<br>
+* Linguagem com maior domínio: Python<br>
 * Conhecimentos em C++ e HTML<br>
 * Conhecimento em Arduino<br>
 * Utilizo Visual Studio Code<br>
