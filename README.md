@@ -25,7 +25,7 @@
 ----------------------------------
 ### 📱Contatos:
 * [Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
-* <a href="https://mail.google.com/mail/?view=cm&fs=1&to=aaaa@gmail.com" target="_blank">lucascalumbi@gmail.com</a>
+* [lucascalumbi@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=lucascalumbi@gmail.com)
 ----------------------------------
 ### 🗯️Estatísticas Gerais:
 ![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
