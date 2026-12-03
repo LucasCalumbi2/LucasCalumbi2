@@ -28,4 +28,4 @@
 • [Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
 
 ----------------------------------
-![Stats](https://github-stats-extended.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight)
+![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
