@@ -7,4 +7,3 @@
 -Sou estudante do curso de Ciência da Computação na CESAR School<br>
 -Habilidades em programação e resolução de problemas<br>
 -Possuo nível intermediário em inglês
-----------------------------------
