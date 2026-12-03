@@ -28,8 +28,8 @@
 * [lucascalumbi@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=lucascalumbi@gmail.com)
 ----------------------------------
 ### 🗯️Estatísticas Gerais:
-![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
+![Stats](https://github-readme-stats.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight&include_all_commits=true)
 
 ----------------------------------
 ### 🗯️Linguagens Utilizadas:
-![Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=LucasCalumbi2&layout=compact&theme=tokyonight)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=LucasCalumbi2&layout=compact&theme=tokyonight)
