@@ -7,7 +7,7 @@
 * Habilidades em programação e resolução de problemas<br>
 * Possuo nível intermediário em inglês<br>
 * Hobbies: jogar Video-Games, ouvir música e andar de bicicleta<br>
-* [Confira o meu portifólio](https://lucascalumbi2.github.io/meu-portfolio/)
+* Confira o meu [portifólio](https://lucascalumbi2.github.io/meu-portfolio/)
 
 ----------------------------------
 ### 🛠Linguagens e Ferramentas:
