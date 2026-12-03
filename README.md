@@ -5,5 +5,5 @@
 ----------------------------------
 ## Sobre mim:
 -Sou estudante do curso de Ciência da Computação na CESAR School<br>
--Dominio em Python e conhecimentos em C++, HTML e Arduino<br>
+-Habilidades em programação e resolução de problemas<br>
 -Possuo nível intermediário em inglês
