@@ -7,7 +7,7 @@
 • Sou estudante do curso de Ciência da Computação na CESAR School<br>
 • Habilidades em programação e resolução de problemas<br>
 • Possuo nível intermediário em inglês<br>
-• Hobbies: jogar video-games, ouvir música e andar de bicicleta
+• Hobbies: jogar Video-Games, ouvir música e andar de bicicleta
 
 ----------------------------------
 ## Linguagens e Ferramentas:
