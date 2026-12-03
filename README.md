@@ -23,9 +23,9 @@
 * [SenseMap](https://github.com/H3artxt/SensiMap) - Totem interativo com mapa tátil com audio descrição
 
 ----------------------------------
-### 📱Contato:
+### 📱Contatos:
 * [Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
-
+* [lucascalumbi@gmail.com](mailto:lucascalumbi@gmail.com)
 ----------------------------------
 ### 🗯️Estatísticas Gerais:
 ![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
