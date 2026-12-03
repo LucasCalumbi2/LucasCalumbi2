@@ -8,6 +8,7 @@
 • Habilidades em programação e resolução de problemas<br>
 • Possuo nível intermediário em inglês
 • Meus tempos livres costumo jogar video-games e andar de bicicleta
+
 ----------------------------------
 ## Linguagens e Ferramentas:
 • Domínio em Python<br>
