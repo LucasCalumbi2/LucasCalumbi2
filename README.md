@@ -1,7 +1,7 @@
 ----------------------------------
 ![gif-fnaf](./assets/gif-fnaf.gif)
 ----------------------------------
-Lucas Calumbi
+Sobre Mim
 ----------------------------------
 <!--
 **LucasCalumbi2/LucasCalumbi2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
