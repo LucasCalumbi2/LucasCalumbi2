@@ -21,3 +21,7 @@
 -[SentinelaLog](https://github.com/Steven794/Projeto_Python) - Sistema escolar com foco em segurança<br>
 -[Sacred Dungeons](https://github.com/LucasCalumbi2/Sacred-Dungeons-game) - Jogo RPG narrativo no code<br>
 -[SenseMap](https://github.com/H3artxt/SensiMap) - Mapa tátil com audio descrição
+
+----------------------------------
+## Contato:
+-[Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
