@@ -27,7 +27,6 @@
 ## Contato:
 • [Meu Linkedin](https://www.linkedin.com/in/lucascalumbi/)
 
-----------------------------------
 ## Estatísticas Gerais:
 ![Stats](https://github-stats-extended.vercel.app/api?username=LucasCalumbi2&show_icons=true&theme=tokyonight)
 
